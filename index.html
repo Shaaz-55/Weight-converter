@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width='device-width', initial-scale=1.0">
+    <title>weight converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Weight Converter</h1>
+        <form>
+            <label for="weight">Weight (kg):</label>
+            <input type="number" id="weight" required>
+            <button type="button" id="submit" onclick="convert()">Convert</button>
+        </form>
+        <div id="result">weight in lbs:
+            <h1 id="xyz">0</h1>
+        </div>
+    </div>
+</body>
+<script>
+    const weightInkg = document.getElementById('weight');
+    function convert() {
+        let ans = weightInkg.value * 2.20462;
+        document.getElementById('xyz').innerText = ans;
+        console.log(ans)
+    }
+</script>
+
+</html>

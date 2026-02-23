@@ -1,0 +1,102 @@
+/* Import cool modern font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Background */
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+}
+
+/* Glass Card */
+.container {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    padding: 40px;
+    width: 380px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    text-align: left;
+    color: #0f172a;
+}
+
+/* Title */
+.container h1 {
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 25px;
+    color: #0c4a6e;
+    letter-spacing: 1px;
+}
+
+/* Label */
+label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #075985;
+}
+
+/* Input */
+input {
+    width: 100%;
+    padding: 12px 15px;
+    margin: 10px 0 20px 0;
+    border-radius: 12px;
+    border: none;
+    outline: none;
+    background: rgba(255, 255, 255, 0.6);
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.05);
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+/* Input focus glow */
+input:focus {
+    box-shadow: 0 0 0 3px rgba(0, 242, 254, 0.4);
+    background: #ffffff;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #2563eb, #06b6d4);
+    color: white;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0 5px 15px rgba(37, 99, 235, 0.4);
+}
+
+/* Button hover effect */
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(6, 182, 212, 0.5);
+}
+
+/* Result section */
+#result {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #075985;
+}
+
+#xyz {
+    margin-top: 8px;
+    font-size: 26px;
+    font-weight: 600;
+    color: black;
+}
